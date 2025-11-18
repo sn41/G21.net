@@ -1,0 +1,14 @@
+C:\DATA\C_SH\G21\G21\bin\Debug\net10.0\G21.exe
+C:\DATA\C_SH\G21\G21\bin\Debug\net10.0\G21.deps.json
+C:\DATA\C_SH\G21\G21\bin\Debug\net10.0\G21.runtimeconfig.json
+C:\DATA\C_SH\G21\G21\bin\Debug\net10.0\G21.dll
+C:\DATA\C_SH\G21\G21\bin\Debug\net10.0\G21.pdb
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\G21.GeneratedMSBuildEditorConfig.editorconfig
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\G21.AssemblyInfoInputs.cache
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\G21.AssemblyInfo.cs
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\G21.csproj.CoreCompileInputs.cache
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\G21.dll
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\refint\G21.dll
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\G21.pdb
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\G21.genruntimeconfig.cache
+C:\DATA\C_SH\G21\G21\obj\Debug\net10.0\ref\G21.dll
